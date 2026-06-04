@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "name": "inmo-flutter",
+  "buildCommand": "flutter build web",
+  "outputDirectory": "build/web",
+  "framework": "flutter"
+}
